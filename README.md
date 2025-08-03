@@ -49,5 +49,17 @@ Calendar view to visually select available slots.
 
 Deployment to a cloud platform like Vercel (frontend) and Render/Heroku (backend).
 
+#screenshots 
+<img width="1920" height="1029" alt="image" src="https://github.com/user-attachments/assets/72cbb869-4c01-40b8-a00e-682de7b715e1" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7e46faae-fb38-4228-9e07-5bf19b6d982f" />
+<img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/93679992-a575-4609-8076-59223d997b44" />
+<img width="1902" height="955" alt="image" src="https://github.com/user-attachments/assets/1db83825-ef72-4d50-bb18-e157829af60c" />
+<img width="1907" height="965" alt="image" src="https://github.com/user-attachments/assets/82166f58-6611-45d1-9dbd-5d3c44cb32a4" />
+
+
+
+
+
+
 
 
